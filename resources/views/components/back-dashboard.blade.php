@@ -1,0 +1,1 @@
+<a href="{{ route('user.dashboard') }}" class="!w-fit absolute bottom-5 right-5"><x-button title="Back to Dashboard"/></a>

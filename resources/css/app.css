@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Lobster&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: "Roboto", ui-sans-serif;
+    --color-light-300: #f1f7f9;
+    --color-green-200: #e2dd76;
+    --color-green-300: #a3b81e;
+    --color-green-400: #385802;
+    --color-green-500: #3e3e07;
+    --color-yellw-300: #ffe81a;
+}
+
+body,
+html {
+    @apply bg-light-300;
+}
+li {
+    @apply list-disc text-green-300;
+}
+.landing-image-section {
+    background-image: url("../../public/assets/landing-image.png");
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+}
